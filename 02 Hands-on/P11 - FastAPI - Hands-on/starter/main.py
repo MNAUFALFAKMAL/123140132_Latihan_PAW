@@ -74,4 +74,28 @@ def tambah_matkul(m: MatkulIn):
 
 
 # TODO 4: PUT /matkul/{kode} dan DELETE /matkul/{kode} (204)
+@app.put("/matkul/{kode}")
+def ubah_matkul(kode: str, m: MatkulIn):
+    for i, existing in enumerate(DATA):
+        if existing["kode"] == kode:
+            if m.kode != kode:
+                for other in DATA:
+                    if other["kode"] == m.kode:
+                        raise HTTPException(
+                            status_code=409, detail="Kode mata kuliah sudah digunakan"
+                        )
+            DATA[i] = {"id": existing["id"], **m.model_dump()}
+            return DATA[i]
+    raise HTTPException(status_code=404, detail="Mata kuliah tidak ditemukan")
+
+
+@app.delete("/matkul/{kode}", status_code=204)
+def hapus_matkul(kode: str):
+    for i, existing in enumerate(DATA):
+        if existing["kode"] == kode:
+            DATA.pop(i)
+            return
+    raise HTTPException(status_code=404, detail="Mata kuliah tidak ditemukan")
+
+
 # TODO tingkat 3: CORSMiddleware untuk http://localhost:3000
