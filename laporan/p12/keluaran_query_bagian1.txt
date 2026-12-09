@@ -1,0 +1,47 @@
+INSERT 0 0
+INSERT 0 5
+    kode    |             nama             | sks | semester 
+------------+------------------------------+-----+----------
+ IF25-21012 | Basis Data                   |   3 |        3
+ IF25-21020 | Jaringan Komputer            |   3 |        3
+ IF25-21099 | Kerja Praktik                |   2 |        3
+ IF25-22014 | Pengembangan Aplikasi Web    |   4 |        3
+ IF25-22017 | Pengembangan Aplikasi Mobile |   3 |        3
+(5 rows)
+
+    nim    |       nama_mahasiswa        |    kode    |         nama_matkul          | sks | semester 
+-----------+-----------------------------+------------+------------------------------+-----+----------
+ 124140102 | Bima                        | IF25-21020 | Jaringan Komputer            |   3 |        3
+ 124140102 | Bima                        | IF25-22014 | Pengembangan Aplikasi Web    |   4 |        3
+ 123140132 | Muhammad Naufal Fikri Akmal | IF25-21012 | Basis Data                   |   3 |        3
+ 123140132 | Muhammad Naufal Fikri Akmal | IF25-21020 | Jaringan Komputer            |   3 |        3
+ 123140132 | Muhammad Naufal Fikri Akmal | IF25-21099 | Kerja Praktik                |   2 |        3
+ 123140132 | Muhammad Naufal Fikri Akmal | IF25-22017 | Pengembangan Aplikasi Mobile |   3 |        3
+ 123140132 | Muhammad Naufal Fikri Akmal | IF25-22014 | Pengembangan Aplikasi Web    |   4 |        3
+ 124140101 | Rani                        | IF25-21012 | Basis Data                   |   3 |        3
+ 124140101 | Rani                        | IF25-22017 | Pengembangan Aplikasi Mobile |   3 |        3
+ 124140101 | Rani                        | IF25-22014 | Pengembangan Aplikasi Web    |   4 |        3
+ 124150103 | Sari                        | IF25-21012 | Basis Data                   |   3 |        3
+(11 rows)
+
+    nim    |            nama             | total_sks 
+-----------+-----------------------------+-----------
+ 123140132 | Muhammad Naufal Fikri Akmal |        15
+ 124140101 | Rani                        |        10
+(2 rows)
+
+    kode    |             nama             | sks 
+------------+------------------------------+-----
+ IF25-21012 | Basis Data                   |   3
+ IF25-21020 | Jaringan Komputer            |   3
+ IF25-22017 | Pengembangan Aplikasi Mobile |   3
+(3 rows)
+
+UPDATE 1
+    kode    |             nama             | sks 
+------------+------------------------------+-----
+ IF25-21012 | Basis Data                   |   3
+ IF25-21020 | Jaringan Komputer            |   3
+ IF25-22017 | Pengembangan Aplikasi Mobile |   3
+(3 rows)
+
