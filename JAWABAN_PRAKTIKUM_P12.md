@@ -1,4 +1,4 @@
-# Jawaban Praktikum Minggu 12 (IF25-22014 Pengembangan Aplikasi Web)
+﻿# Jawaban Praktikum Minggu 12 (IF25-22014 Pengembangan Aplikasi Web)
 
 Nama: Muhammad Naufal Fikri Akmal
 NIM: 123140132
@@ -277,7 +277,7 @@ Screenshot-nya saya ambil pake Playwright dari aplikasi yang beneran jalan di
 laptop saya, bukan gambar bikinan. Keluaran psql saya copy apa adanya dari
 terminal.
 
-Commit: https://github.com/MNAUFALFAKMAL/123140132_Latihan_PAW/commit/COMMIT_DOCS
+Commit: https://github.com/MNAUFALFAKMAL/123140132_Latihan_PAW/commit/78cca88
 
 ---
 
@@ -300,4 +300,4 @@ Commit: https://github.com/MNAUFALFAKMAL/123140132_Latihan_PAW/commit/COMMIT_DOC
 | 4.1 | https://github.com/MNAUFALFAKMAL/uts-paw/commit/f0ba8cc |
 | 4.2 | https://github.com/MNAUFALFAKMAL/uts-paw/commit/f0ba8cc |
 | 4.3 | https://github.com/MNAUFALFAKMAL/uts-paw/commit/0eac1e4 |
-| 4.4 | https://github.com/MNAUFALFAKMAL/123140132_Latihan_PAW/commit/COMMIT_DOCS |
+| 4.4 | https://github.com/MNAUFALFAKMAL/123140132_Latihan_PAW/commit/78cca88 |
