@@ -3,3 +3,18 @@ solusi/
 src/
 RPS_MK_IF25-22014.pdf
 .DS_Store
+
+# virtualenv python
+.venv/
+__pycache__/
+*.pyc
+
+# node
+node_modules/
+.next/
+
+# repo proyek UTS (punya riwayat git sendiri)
+uts-paw/
+
+# file .env tidak pernah di-commit
+.env
