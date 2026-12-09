@@ -7,7 +7,7 @@ app = FastAPI(title="API KRS")
 # CORS untuk Next.js P7 (soal 1.4 / tingkat 3)
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000"],
+    allow_origins=["http://localhost:3000", "http://localhost:3003"],
     allow_methods=["*"],
     allow_headers=["*"],
 )
